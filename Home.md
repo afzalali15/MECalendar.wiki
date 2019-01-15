@@ -1,5 +1,21 @@
 Welcome to the MECalendar wiki!
 
+# Version 0.1.5
+_**Now you can control selection of previous dates**_
+```xml
+...
+DisablePreviousDates="true"
+...
+```
+
+Default : false
+
+**If you don't want old dates to be clickable, make DisablePreviousDates => true in XAML**
+
+***
+
+
+
 # Version 0.1.1
 _**Added DateSelected and MonthChanged Command**_
 ```xml
