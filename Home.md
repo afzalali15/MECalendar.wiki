@@ -1,7 +1,7 @@
 Welcome to the MECalendar wiki!
 
 # Version 0.1.5
-_**Now you can control selection of previous dates**_
+_**Disable click event for past dates**_
 ```xml
 ...
 DisablePreviousDates="true"
